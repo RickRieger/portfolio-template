@@ -306,6 +306,10 @@ const exercises = [
     name: 'Objective Reasoning (functions with objects)',
     code: 'https://github.com/RickRieger/objective-reasoning',
   },
+  {
+    name: 'Term 1 Midterm Exam',
+    code: 'https://github.com/RickRieger/2021-03-09-midterm',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
