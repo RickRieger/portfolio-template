@@ -302,6 +302,10 @@ const exercises = [
     name: 'Wait, I Object! (objects)',
     code: 'https://github.com/RickRieger/wait-i-object',
   },
+  {
+    name: 'Objective Reasoning (functions with objects)',
+    code: 'https://github.com/RickRieger/objective-reasoning',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
