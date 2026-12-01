@@ -314,6 +314,10 @@ const exercises = [
     name: 'Objectively Funcy (functions that change objects)',
     code: 'https://github.com/RickRieger/objectively-funcy',
   },
+  {
+    name: 'Array of Radioactive Mutants (array mutation)',
+    code: 'https://github.com/RickRieger/array-of-radioactive-mutants',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
