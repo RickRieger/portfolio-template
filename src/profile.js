@@ -318,6 +318,11 @@ const exercises = [
     name: 'Array of Radioactive Mutants (array mutation)',
     code: 'https://github.com/RickRieger/array-of-radioactive-mutants',
   },
+  {
+    name: 'This Might Be A DOMb Idea (first DOM exercise)',
+    url: 'https://rickrieger.github.io/this-might-be-a-domb-idea/',
+    code: 'https://github.com/RickRieger/this-might-be-a-domb-idea',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
