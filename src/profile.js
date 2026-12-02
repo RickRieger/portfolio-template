@@ -384,6 +384,10 @@ const exercises = [
     url: 'https://rickrieger.github.io/intro-day-1-in-class/',
     code: 'https://github.com/RickRieger/intro-day-1-in-class',
   },
+  {
+    name: 'Callback Intro, Part 1 (first, last, each, indexOf, map)',
+    code: 'https://github.com/RickRieger/callback-intro-incomplete-part-1',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
