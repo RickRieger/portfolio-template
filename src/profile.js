@@ -364,6 +364,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/holy-media-queries-batman-flexbox/',
     code: 'https://github.com/RickRieger/holy-media-queries-batman-flexbox',
   },
+  {
+    name: 'ToDOM (to-do list: add, edit, complete, delete)',
+    url: 'https://rickrieger.github.io/todom/',
+    code: 'https://github.com/RickRieger/todom',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
