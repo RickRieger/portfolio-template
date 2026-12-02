@@ -164,6 +164,7 @@ const miscellaneous = [
     id: 'misc6',
     name: 'Hacker-news-clone',
     url: 'https://rickrieger.github.io/hacker-snooze/',
+    url_github_frontend: 'https://github.com/RickRieger/hacker-snooze',
   },
   {
     // Add image in './styles/images.css' in #misc7
