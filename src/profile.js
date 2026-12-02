@@ -328,6 +328,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/domosaur/',
     code: 'https://github.com/RickRieger/domosaur',
   },
+  {
+    name: 'Pong (animation loop, bouncing ball)',
+    url: 'https://rickrieger.github.io/pong/',
+    code: 'https://github.com/RickRieger/pong',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
