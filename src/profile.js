@@ -145,6 +145,7 @@ const miscellaneous = [
     id: 'misc3',
     name: 'Satellite Finder',
     url: 'https://rickrieger.github.io/i-need-space/',
+    url_github_frontend: 'https://github.com/RickRieger/i-need-space',
   },
   {
     // Add image in './styles/images.css' in #misc1
