@@ -370,6 +370,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/todom/',
     code: 'https://github.com/RickRieger/todom',
   },
+  {
+    name: 'BootstrAPI (fetch from three APIs: dogs, weather, jokes; Bootstrap)',
+    url: 'https://rickrieger.github.io/bootstrapi/',
+    code: 'https://github.com/RickRieger/bootstrapi',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
