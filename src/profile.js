@@ -153,6 +153,7 @@ const miscellaneous = [
     id: 'misc4',
     name: 'Recipe Finder',
     url: 'https://rickrieger.github.io/final_project-/',
+    url_github_frontend: 'https://github.com/RickRieger/final_project-',
   },
   {
     // Add image in './styles/images.css' in #misc2
