@@ -165,7 +165,7 @@ const miscellaneous = [
   {
     // Add image in './styles/images.css' in #misc3
     id: 'misc6',
-    name: 'Hacker-news-clone',
+    name: 'Hacker News Clone',
     url: 'https://rickrieger.github.io/hacker-snooze/',
     url_github_frontend: 'https://github.com/RickRieger/hacker-snooze',
   },
