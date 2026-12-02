@@ -157,6 +157,7 @@ const miscellaneous = [
     id: 'misc5',
     name: 'Drum Machine',
     url: 'https://rickrieger.github.io/drum-machine/',
+    url_github_frontend: 'https://github.com/RickRieger/drum-machine',
   },
   {
     // Add image in './styles/images.css' in #misc3
