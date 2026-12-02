@@ -136,8 +136,9 @@ const miscellaneous = [
   {
     // Add image in './styles/images.css' in #misc2
     id: 'misc2',
-    name: 'BS- Paint',
+    name: 'BS Paint',
     url: 'https://rickrieger.github.io/bs-paint/',
+    url_github_frontend: 'https://github.com/RickRieger/bs-paint',
   },
   {
     // Add image in './styles/images.css' in #misc3
