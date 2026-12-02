@@ -333,6 +333,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/pong/',
     code: 'https://github.com/RickRieger/pong',
   },
+  {
+    name: 'Extinction Event (event.target and forEach)',
+    url: 'https://rickrieger.github.io/extinction-event/',
+    code: 'https://github.com/RickRieger/extinction-event',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
