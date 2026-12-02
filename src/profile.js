@@ -130,8 +130,9 @@ const miscellaneous = [
   {
     // Add image in './styles/images.css' in #misc1
     id: 'misc1',
-    name: 'jQuery-Jeopardy',
+    name: 'jQuery Jeopardy',
     url: 'https://rickrieger.github.io/jquery-jeopardy/',
+    url_github_frontend: 'https://github.com/RickRieger/jquery-jeopardy',
   },
   {
     // Add image in './styles/images.css' in #misc2
