@@ -353,6 +353,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/calculator/',
     code: 'https://github.com/RickRieger/calculator',
   },
+  {
+    name: 'Emoji Translator (form inputs, radio buttons, live updates)',
+    url: 'https://rickrieger.github.io/emoji-translator/',
+    code: 'https://github.com/RickRieger/emoji-translator',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
