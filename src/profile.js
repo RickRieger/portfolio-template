@@ -379,6 +379,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/bootstrapi/',
     code: 'https://github.com/RickRieger/bootstrapi',
   },
+  {
+    name: 'Intro Day 1 (20 functions with Mocha and Chai tests)',
+    url: 'https://rickrieger.github.io/intro-day-1-in-class/',
+    code: 'https://github.com/RickRieger/intro-day-1-in-class',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
