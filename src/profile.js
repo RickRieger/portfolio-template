@@ -412,6 +412,10 @@ const exercises = [
     name: 'Express Games API (full CRUD with validation, find by name)',
     code: 'https://github.com/RickRieger/express-games-hw',
   },
+  {
+    name: 'Recipe API with MongoDB (Express, Mongoose, first database app)',
+    code: 'https://github.com/RickRieger/homework-practice-mongodb',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
