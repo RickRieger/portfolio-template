@@ -408,6 +408,10 @@ const exercises = [
     name: 'Express Product API (full CRUD routes, EJS home page)',
     code: 'https://github.com/RickRieger/express-app-practice',
   },
+  {
+    name: 'Express Games API (full CRUD with validation, find by name)',
+    code: 'https://github.com/RickRieger/express-games-hw',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
