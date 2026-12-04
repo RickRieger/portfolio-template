@@ -420,6 +420,10 @@ const exercises = [
     name: 'Product and User API with MongoDB (Express, Mongoose, bcrypt passwords)',
     code: 'https://github.com/RickRieger/product-practice-mongodb',
   },
+  {
+    name: 'Suggestion Box API with MongoDB (Express, Mongoose)',
+    code: 'https://github.com/RickRieger/backend-api',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
