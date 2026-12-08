@@ -424,6 +424,10 @@ const exercises = [
     name: 'Suggestion Box API with MongoDB (Express, Mongoose)',
     code: 'https://github.com/RickRieger/backend-api',
   },
+  {
+    name: 'Sign-up and Login API, commented line by line (Express, MongoDB, bcrypt, JWT)',
+    code: 'https://github.com/RickRieger/commented-work',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
