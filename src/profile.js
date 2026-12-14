@@ -428,6 +428,15 @@ const exercises = [
     name: 'Sign-up and Login API, commented line by line (Express, MongoDB, bcrypt, JWT)',
     code: 'https://github.com/RickRieger/commented-work',
   },
+  {
+    name: 'Todo App in React, saving to my own API (live: GitHub Pages + Render + MongoDB Atlas)',
+    url: 'https://rickrieger.github.io/react-intro/',
+    code: 'https://github.com/RickRieger/react-intro',
+  },
+  {
+    name: 'Todo API behind the React todo app (Express, MongoDB, hosted on Render)',
+    code: 'https://github.com/RickRieger/todo-backend',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
