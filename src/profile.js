@@ -452,6 +452,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/react-rebuild/',
     code: 'https://github.com/RickRieger/react-rebuild',
   },
+  {
+    name: 'React Imager: photo viewer with thumbnails, random, back and forward',
+    url: 'https://rickrieger.github.io/react-imager/',
+    code: 'https://github.com/RickRieger/react-imager',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
