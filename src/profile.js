@@ -442,6 +442,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/intro-react-app/',
     code: 'https://github.com/RickRieger/intro-react-app',
   },
+  {
+    name: 'React App, Explained: class todo app with my notes on state, props and lifecycle',
+    url: 'https://rickrieger.github.io/react-app-explained/',
+    code: 'https://github.com/RickRieger/react-app-explained',
+  },
 ];
 // Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
 // To get your own jotform link, go to https://formspree.io/
